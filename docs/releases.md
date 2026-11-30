@@ -86,8 +86,8 @@ The maintainer chooses the next stable version and reviews compatibility and mig
 guidance before release. Stable versions only publish to npm `latest`; prereleases
 need a separately agreed channel policy.
 
-Node >=22.19.0 and Pi **1.6.0** are the tested baseline. CI runs every check on Node
-22.19.0 and Node 24 with pinned Pi 1.6.0 development packages, not an implied matrix of
+Node >=22.19.0 and Pi **1.6.1** are the tested baseline. CI runs every check on Node
+22.19.0 and Node 24 with pinned Pi 1.6.1 development packages, not an implied matrix of
 all Pi versions. Wildcard host peers are not proof of compatibility with other Pi
 versions. Keep the root extension entrypoint `./index.ts`, which re-exports `src/index.ts`.
 Do not add a runtime dependency on pi-subagents. `@howarewoo/pi-subagents` is a test-only
@@ -135,7 +135,7 @@ npm run test:package
 tests. `release:check` checks stable tag/manifest/lockfile agreement (name, version, engines and
 dependency fields), the MIT license field, public publish access and one exact nonempty
 version heading. `test:package` packs and installs into a disposable
-clean consumer without bundled host peers or install scripts, loads with real Pi 1.6.0,
+clean consumer without bundled host peers or install scripts, loads with real Pi 1.6.1,
 and exercises controlled fallback recovery. No live provider calls are made.
 
 To verify an already-packed artifact without repacking:
