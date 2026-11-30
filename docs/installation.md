@@ -4,7 +4,7 @@ How to install the extension, which hosts it is tested on, and how to update, pi
 
 ## Install
 
-Requires **Node 22.19+** and **Pi 1.6.0**, the tested host. Other Pi versions are not
+Requires **Node 22.19+** and **Pi 1.6.1**, the tested host. Other Pi versions are not
 established as compatible by these tests. Wildcard host peer dependencies follow Pi's
 package format, not a compatibility promise.
 
