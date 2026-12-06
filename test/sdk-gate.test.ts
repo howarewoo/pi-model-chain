@@ -345,7 +345,10 @@ test("branch/reset routing survives reload; direct calls are read-only", async (
     await f.session.reload();
     await f.session.prompt("after reload");
     assert.equal(f.calls.at(-1), "b");
-    const reopened = SessionManager.open(f.session.sessionManager.getSessionFile()!);
+    const reopened = SessionManager.open(
+      f.session.sessionManager.getSessionFile()!,
+      join(f.dir, "sessions"),
+    );
     assert.deepEqual(reopened.getBranch(), f.session.sessionManager.getBranch());
     const before = f.session.sessionManager.getBranch().length;
     const direct = await context!.modelRegistry
@@ -1095,7 +1098,7 @@ test("persisted backup is restored by a newly constructed SDK session", async ()
         modelRuntime: f.runtime,
         settingsManager: f.settings,
         resourceLoader: loader,
-        sessionManager: SessionManager.open(file),
+        sessionManager: SessionManager.open(file, join(f.dir, "sessions")),
         tools: [],
       })
     ).session;

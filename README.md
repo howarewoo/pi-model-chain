@@ -24,7 +24,7 @@ Chains apply to the main Pi session only. Picking a single model turns the chain
 
 ## Project status
 
-Actively maintained, with releases below 1.0 (the npm badge shows the current version). It needs Node 22.19 or newer and is tested with Pi 1.6.1. Other Pi versions haven't been tested. Before 1.0, a minor release can change behavior, so read the [update notes](docs/installation.md#updates-and-rollback) before upgrading.
+Actively maintained, with releases below 1.0 (the npm badge shows the current version). It needs Node 22.19 or newer and is tested with Pi 1.8.0. Other Pi versions haven't been tested. Before 1.0, a minor release can change behavior, so read the [update notes](docs/installation.md#updates-and-rollback) before upgrading.
 
 ## Install
 
