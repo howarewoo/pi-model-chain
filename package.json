@@ -11,15 +11,15 @@
     "pi-package",
     "retry"
   ],
-  "homepage": "https://github.com/howarewoo/pi-model-chain#readme",
+  "homepage": "https://github.com/woostack-labs/pi-model-chain#readme",
   "bugs": {
-    "url": "https://github.com/howarewoo/pi-model-chain/issues"
+    "url": "https://github.com/woostack-labs/pi-model-chain/issues"
   },
   "license": "MIT",
   "author": "Adam Woo",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/howarewoo/pi-model-chain.git"
+    "url": "git+https://github.com/woostack-labs/pi-model-chain.git"
   },
   "files": [
     "index.ts",

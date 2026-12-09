@@ -1,7 +1,7 @@
 # Release guide
 
 Prepare deliberate releases of `@howarewoo/pi-model-chain` from
-`howarewoo/pi-model-chain`. These maintainer procedures are not authorization to
+`woostack-labs/pi-model-chain`. These maintainer procedures are not authorization to
 publish. Ordinary main pushes do not publish. Local checks do not establish GitHub
 protection, npm ownership, OIDC provenance or a consumer release.
 
@@ -11,13 +11,14 @@ protection, npm ownership, OIDC provenance or a consumer release.
 an npm package owner must complete these steps before the first release. They are not
 performed by this repository's files, CI or local scripts.
 
-1. **Rename the GitHub repository** from `howarewoo/pi-model-fallback` to
-   `howarewoo/pi-model-chain` once the rename changes are on `main`, before any release.
-   The `release.yml` guard accepts only `howarewoo/pi-model-chain`, and `package.json`
-   must name the actual repository for npm provenance. Update local clones with
-   `git remote set-url origin https://github.com/howarewoo/pi-model-chain.git`. GitHub
-   redirects the old URLs; do not reuse the old repository name, because that removes the
-   redirects. See [GitHub's rename documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository).
+1. **Use the current GitHub repository.** The repository lives at
+   `woostack-labs/pi-model-chain` (moved from `howarewoo/pi-model-chain`, earlier
+   `howarewoo/pi-model-fallback`). The `release.yml` guard accepts only
+   `woostack-labs/pi-model-chain`, and `package.json` must name the actual repository for
+   npm provenance. Update local clones with
+   `git remote set-url origin https://github.com/woostack-labs/pi-model-chain.git`. GitHub
+   redirects the old URLs; do not create a new repository at an old name, because that
+   removes the redirects. See [GitHub's transfer documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository).
 2. **Confirm npm scope rights.** Your npm account must be able to publish
    `@howarewoo/pi-model-chain` in the `@howarewoo` scope, with two-factor authentication.
 3. **Protect GitHub.** Independently verify the external controls:
@@ -46,7 +47,7 @@ performed by this repository's files, CI or local scripts.
 
    | Field                | Value            |
    | -------------------- | ---------------- |
-   | Organization or user | `howarewoo`      |
+   | Organization or user | `woostack-labs`  |
    | Repository           | `pi-model-chain` |
    | Workflow filename    | `release.yml`    |
    | Environment name     | `npm`            |
