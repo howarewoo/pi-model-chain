@@ -32,7 +32,7 @@ Actively maintained, with releases below 1.0 (the npm badge shows the current ve
 pi install npm:@howarewoo/pi-model-chain
 ```
 
-To install from Git instead, run `pi install git:github.com/howarewoo/pi-model-chain`. Install from only one source, or Pi loads the extension twice. Extensions run with the same system permissions as Pi, so review the source before installing. See [installation and updates](docs/installation.md) for updates, pinned versions and rollback.
+To install from Git instead, run `pi install git:github.com/woostack-labs/pi-model-chain`. Install from only one source, or Pi loads the extension twice. Extensions run with the same system permissions as Pi, so review the source before installing. See [installation and updates](docs/installation.md) for updates, pinned versions and rollback.
 
 ## Quick start
 
@@ -72,19 +72,19 @@ The [usage guide](docs/usage.md) covers the full setup, including the retry sett
 
 ## Documentation
 
-| Topic                                                                                 | What it covers                                                   |
-| ------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Using model chains](docs/usage.md)                                                   | Full setup, retry settings, status, reset and changed chains     |
-| [Manage chains with /chain](docs/chain-manager.md)                                    | The overlay, its keys, the model picker and saving               |
-| [Configuration reference](docs/configuration.md)                                      | Every field in `model-chain.json` and how model scopes apply     |
-| [Recovery and safety](docs/recovery.md)                                               | Which failures switch models, retry counting, cost and tool runs |
-| [Troubleshooting](docs/troubleshooting.md)                                            | Common problems and how to fix them                              |
-| [Installation and updates](docs/installation.md)                                      | Host support, install sources, updates, pinning and rollback     |
-| [Coexistence with pi-subagents](docs/coexistence.md)                                  | Running both extensions together                                 |
-| [Local development](docs/development.md)                                              | Checks, tests and the package test                               |
-| [Releases](docs/releases.md) and [changelog](CHANGELOG.md)                            | Publishing process and user-facing changes                       |
-| [Security policy](SECURITY.md)                                                        | Reporting vulnerabilities and trust boundaries                   |
-| [Contribution rules](https://github.com/howarewoo/pi-model-chain/blob/main/AGENTS.md) | PR titles and changelog policy                                   |
+| Topic                                                                                     | What it covers                                                   |
+| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [Using model chains](docs/usage.md)                                                       | Full setup, retry settings, status, reset and changed chains     |
+| [Manage chains with /chain](docs/chain-manager.md)                                        | The overlay, its keys, the model picker and saving               |
+| [Configuration reference](docs/configuration.md)                                          | Every field in `model-chain.json` and how model scopes apply     |
+| [Recovery and safety](docs/recovery.md)                                                   | Which failures switch models, retry counting, cost and tool runs |
+| [Troubleshooting](docs/troubleshooting.md)                                                | Common problems and how to fix them                              |
+| [Installation and updates](docs/installation.md)                                          | Host support, install sources, updates, pinning and rollback     |
+| [Coexistence with pi-subagents](docs/coexistence.md)                                      | Running both extensions together                                 |
+| [Local development](docs/development.md)                                                  | Checks, tests and the package test                               |
+| [Releases](docs/releases.md) and [changelog](CHANGELOG.md)                                | Publishing process and user-facing changes                       |
+| [Security policy](SECURITY.md)                                                            | Reporting vulnerabilities and trust boundaries                   |
+| [Contribution rules](https://github.com/woostack-labs/pi-model-chain/blob/main/AGENTS.md) | PR titles and changelog policy                                   |
 
 ## License
 
